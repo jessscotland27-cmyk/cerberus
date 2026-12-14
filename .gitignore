@@ -1,0 +1,7 @@
+/target
+/report*.json
+/report*.txt
+*.jks
+*.keystore
+src.bak*
+.env

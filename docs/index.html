@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>cerberus</title>
+<style>
+ body{background:#0b0d10;color:#d6dde6;font:16px/1.65 ui-monospace,monospace;max-width:760px;margin:60px auto;padding:0 24px}
+ h1{color:#5fd7ff;letter-spacing:.06em}code{background:#161a20;padding:2px 6px;border-radius:3px}
+ pre{background:#161a20;padding:14px;border-radius:6px;overflow:auto}
+ a{color:#5fd7ff}
+</style>
+<h1>CERBERUS</h1>
+<p>Keyless leaked-secret hunter. Hedged provider routing, layered decoding, checksum algebra across BTC / ETH / BSC / Polygon / Solana.</p>
+<h2>Install</h2>
+<pre>gh release download --repo REPLACE_OWNER/REPLACE_REPO --pattern '*linux*'
+tar -xzf cerberus-linux-x86_64.tar.gz
+./cerberus --budget 180 --target 10</pre>
+<h2>Build</h2>
+<pre>git clone https://github.com/REPLACE_OWNER/REPLACE_REPO
+cd REPLACE_REPO
+cargo build --release</pre>
+<p>Every push to <code>main</code> produces a fresh binary artifact under the Actions tab.</p>
